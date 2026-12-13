@@ -1,0 +1,53 @@
+# Virtual environments, packaging & Python caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+build/
+dist/
+
+# Training checkpoints & weights
+checkpoints/
+checkpoints_*/
+checkpoints_translit/
+*.pt
+*.pth
+*.ckpt
+
+# Finetuning scripts & configs
+src/finetune_config.py
+src/finetune_translit.py
+src/translit_collate.py
+
+# Runtime logs, evaluation outputs, temp files, and generated audio
+logs/
+outputs/
+*.log
+*.tmp
+*.bak
+*.wav
+
+# Non-TTS scratch, demo, diagram, and local agent files
+.agents/
+test.ipynb
+demo_audio/
+demo.html
+demo_video.mp4
+generate_demo.py
+export_demo_video.py
+/codec_arch.html
+/codec_arch.png
+/tts_arch.html
+/tts_arch.png
+
+# Editor, environment & OS artifacts
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

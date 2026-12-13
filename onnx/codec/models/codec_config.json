@@ -1,0 +1,11 @@
+{
+  "precision": "fp16",
+  "io_dtype": "float32",
+  "sample_rate": 24000,
+  "hop_length": 2000,
+  "n_codebooks": 8,
+  "codebook_size": 2048,
+  "codec_step": 234000,
+  "encoder_file": "codec_encoder_fp16.onnx",
+  "decoder_file": "codec_decoder_fp16.onnx"
+}
