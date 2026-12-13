@@ -2,7 +2,17 @@
 
 TamilTTS-Tiny is a 7.27M-parameter encoder-decoder transformer (10.25M total parameters including the 2.99M-parameter TamilTTS-Tiny Codec) for English and Tamil text to speech. It predicts discrete tokens for an 8-codebook, 12 Hz audio codec and generates 24 kHz mono audio on CPU through ONNX Runtime without PyTorch.
 
+- **Live Demo (Hugging Face Spaces):** https://huggingface.co/spaces/harshitv804/TamilTTS-Tiny
+
+## Architecture
+
+### TamilTTS-Tiny
+
 ![TamilTTS-Tiny architecture](assets/tts_arch.png)
+
+### TamilTTS-Tiny Codec
+
+![TamilTTS-Tiny Codec architecture](assets/codec_arch.png)
 
 ## Specifications
 
